@@ -9,11 +9,12 @@ You can save frequently visited locations to your database. This is useful for y
 ### How to add a Favourite
 1.  Go to the **Favourites** tab (Star icon).
 2.  Tap the **+** (Plus) button.
-3.  **Search or Select:** You can type an address or pick your current location.
-4.  **Name it:** Give it a clear name (e.g., "Gym", "Warehouse", "Mom's House").
+3.  **Name it:** Give it a clear name (e.g., "Gym", "Warehouse", "Mom's House") or search for a POI (Point of Interest)
+3.  **Search or Select:** Search for the correct address or keep it from the POI-Search.
+
 
 ### Editing
-Swipe left on any item in the list to **Edit** or **Delete** it.
+Tap on any item in the list to **Edit** or **Delete** it.
 
 ---
 
@@ -27,7 +28,7 @@ When you finish a trip, the app looks at your Start and End coordinates.
 2.  If you are close to a saved location (e.g., within 150 meters of "Home"), the app **automatically ignores the GPS address** and writes "Home" in your trip log instead.
 
 **The Benefit:**
-Instead of a report full of slightly different addresses (*10 Downing St* vs *10-12 Downing Street*), your export will show a consistent listing for "Office" every single time.
+Instead of a report full of slightly different addresses (*10 Downing St* vs *10-12 Downing Street*), your export will show a consistent listing for "Office, [Address]" every single time.
 
 ## ⚙️ Configuring the Radius
 
