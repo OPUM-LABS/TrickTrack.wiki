@@ -34,8 +34,9 @@ If you make a mistake, tap **Reset Times** at the bottom left to return to the d
 
 | Trigger Type | Inside Schedule | Outside Schedule |
 | :--- | :--- | :--- |
-| **🚗 Automatic (Stillness)** | ✅ **Tracks** | ❌ **Ignored** (App sleeps) |
-| **🚙 Bluetooth Start** | ✅ **Tracks** | ❌ **Ignored** (Connection ignored) |
+| **🚗 Automatic** | ✅ **Tracks** | ❌ **Ignored** (App sleeps) |
+| **🚙 Bluetooth** | ✅ **Tracks** | ❌ **Ignored** (Connection ignored) |
+| **🚗🚙 Both** | ✅ **Tracks, Bluetooth preferred** | ❌ **Ignored** (App sleeps) |
 | **👆 Manual Start** | ✅ **Tracks** | ✅ **Tracks** (User overrides schedule) |
 
 > **Note:** If you manually tap the **"Start"** button, TrickTrack assumes you know what you are doing and will record the trip regardless of what time it is. The schedule strictly controls the *automatic* background triggers.
