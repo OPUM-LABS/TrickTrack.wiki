@@ -1,6 +1,3 @@
-# **🚧 Work in progress... 🚧**
-
-
 Your driving data is valuable. To ensure you never lose your history—even if you lose your phone—**TrickTrack** offers a powerful automated backup system.
 
 Unlike the CSV/PDF export (which is primary for taxes), this creates a full **JSON system backup** that can restore your Trips AND Settings perfectly on a new device. The size is really small, as it contains just text.
