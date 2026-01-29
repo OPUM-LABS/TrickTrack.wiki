@@ -22,18 +22,27 @@ Before setting this up, ensure:
 3. Tracking now works based on both, the speed and the Bluetooth connection.
 (If both apply, Bluetooth wins, i.e., automatic tracking is stopped and restarted based on the Bluetooth connection.)
 
+### Add manual Trip
+1.  Open **TrickTrack** and go to **Trips**.
+2.  On the top, select the **+** symbol.
+3.  Enter the values manually.
+4.  Tap on the **Calculator** symbol to calculate the distance
+
 ## ❓ Common Questions
 
 **Q: Does it use more battery?**
-A: No. The app passively waits for the Android system to announce "Hey, we just connected to the car!" It does not constantly scan for devices.
+- A: No. The app passively waits for the Android system to announce "Hey, we just connected to the car!" It does not constantly scan for devices.
 
 **Q: Why didn't it start?**
-A: The trigger happens when the phone **actively connects**, not just when it is near.
+- A: The trigger happens when the phone **actively connects**, not just when it is near.
 * Ensure your car's multimedia system is on.
 * Sometimes Android takes 10-20 seconds after the car starts to finalize the Bluetooth handshake.
 
 **Q: Can I use this with my headphones?**
-A: Yes! If you ride a motorcycle or bike and use a specific headset, you can select that headset in the "Select Device" list to auto-track your rides.
+- A: Yes! If you ride a motorcycle or bike and use a specific headset, you can select that headset in the "Select Device" list to auto-track your rides.
+
+**Q: The measured distance is wrong. How can i correct it?**
+- A: Open the trip by tapping on in. Tap on the **Calculator** symbol. The distance gets calculated via OSMR.
 
 ---
 [🏠 Back to Home](Home)
