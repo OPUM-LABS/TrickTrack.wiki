@@ -6,17 +6,29 @@ This is handled by two systems working together: **Favourites** and **Smart Loca
 
 You can save frequently visited locations to your database. This is useful for your Home, Work, or regular client locations.
 
-### How to add a Favourite
-1.  Go to the **Favourites** tab (Star icon).
+### How to add a Place
+1.  Go to the **Favourites** site (Star icon) and select the **Places** tab.
 2.  Tap the **+** (Plus) button.
 3.  **Name it:** Give it a clear name (e.g., "Gym", "Warehouse", "Mom's House") or search for a POI (Point of Interest)
 3.  **Search or Select:** Search for the correct address or keep it from the POI-Search.
+
+You can also manage the following lists in the Favourites screen that are used for the reports:
+
+### 👤 Drivers
+Store profiles for different drivers who use this device or vehicle.
+
+### 🏢 Companies
+Store details about the organizations associated with your trips.
+
+### 🚗 Vehicles
+Manage a list of vehicles used for tracking.
 
 
 ### Editing
 Tap on any item in the list to **Edit** or **Delete** it.
 
 ---
+
 
 ## 🧠 Smart Location Snapping
 
